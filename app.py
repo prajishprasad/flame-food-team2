@@ -6,10 +6,26 @@ app.secret_key = "supersecretkey"  # Needed for sessions (to store cart data)
 
 # Dummy data: cafes and menus
 cafes = {
-    "Cafe One": ["Coffee", "Sandwich", "Muffin"],
-    "Cafe Two": ["Tea", "Burger", "Fries"],
-    "Cafe Three": ["Pizza", "Pasta", "Salad"],
-    "Cafe Four": ["Idli", "Dosa", "Filter Coffee"]
+    "Cafe One": [
+        {"name": "Coffee", "price": 40},
+        {"name": "Sandwich", "price": 80},
+        {"name": "Muffin", "price": 50}
+    ],
+    "Cafe Two": [
+        {"name": "Tea", "price": 30},
+        {"name": "Burger", "price": 100},
+        {"name": "Fries", "price": 60}
+    ],
+    "Cafe Three": [
+        {"name": "Pizza", "price": 120},
+        {"name": "Pasta", "price": 100},
+        {"name": "Salad", "price": 70}
+    ],
+    "Cafe Four": [
+        {"name": "Idli", "price": 40},
+        {"name": "Dosa", "price": 60},
+        {"name": "Filter Coffee", "price": 40}
+    ]
 }
 
 @app.route("/")
